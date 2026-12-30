@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Documento PDF</programmeC1MAdeira_official.docx.pdf>
+<title>Documento PDF</title>
 <style>
 html, body {
   margin: 0;
@@ -17,11 +17,25 @@ iframe {
   height: 100vh;
   border: 0;
 }
+.share-link {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  z-index: 1;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: #fff;
+  color: #111;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 20%);
+  font: 14px Arial, sans-serif;
+  text-decoration: none;
+}
 </style>
 </head>
 <body>
+<a class="share-link" href="10.pdf" download>Baixar PDF</a>
 <iframe
-src="https://mozilla.github.io/pdf.js/web/viewer.html?file=https://marcopribeiro74-tech.github.io/visualizador-pdf/documento.pdf#zoom=page-width"
+src="10.pdf"
 title="Documento PDF">
 </iframe>
 </body>
